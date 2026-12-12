@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 407｜Pixel Wayfinding: keeps the photograph in the upper half and turns the lower half into a full-bleed field of large square pixels. Square blocks distil the photo’s main colours and spatial layers, with staggered values and vertical stretches like an enlarged low-resolution image. Clear high-key colour uses neighbouring hues with occasional near-complementary accents. Small black archive labels scatter on an asymmetric modular grid, some vertical, each pairing a solid square and number with a short description of a specific object, action or place. Text may use any language; Chinese uses simplified characters, and small English may accompany it. Each poster restarts its numbering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-407 or asks for a bright pixel mosaic, vertical pixel stretch or wayfinding-label poster from a photo.",
+  "short_description": "像素导视：把照片下半幅化作明亮方格像素场，并排入黑色导视标签",
+  "zh-CN": {
+    "name": "像素导视",
+    "tagline": "照片上半幅保持真实，下半幅化成明亮方格像素场，配上黑色导视标签。",
+    "look": "上半幅保留原照片的真实摄影风貌。下半幅把照片的空间层次和主色分布拆成方格色块，明暗错落并向下纵向拉伸，像放大后的低像素照片；色相随照片变化，以清透的高明度和纯度为主，邻近色统调，点缀少量近互补色。黑色小标签沿模块网格散落在两侧和中部，部分竖排，每条以实心黑方块开头，写档案编号和一行描述，标题取自照片里的具体物件、动作或地点。",
+    "traits": [
+      "方格像素色阵",
+      "纵向像素拉伸",
+      "清透高调配色",
+      "模块网格排布",
+      "黑色导视标签"
+    ],
+    "good": [
+      "色块和空间层次鲜明的风景：湖岸、山林、街巷",
+      "形状清楚的单件物品：一杯饮料、一只水果碗",
+      "颜色丰富且主体明确的花束或人物照片"
+    ],
+    "poor": [
+      "主体与背景混在一起、难以辨认主要色块的照片",
+      "需要保留细密纹理或照片细节完全不变的需求",
+      "要求暗沉低饱和色调或无标签画面的需求"
+    ]
+  },
+  "en": {
+    "name": "Pixel Wayfinding",
+    "tagline": "Keeps the photo above and turns the lower half into a bright pixel field with black wayfinding labels.",
+    "look": "The upper half keeps the photograph’s true photographic look. Below, square colour blocks distil its spatial layers and main colour masses, with staggered values and vertical stretches that resemble an enlarged low-resolution photo. Hues follow the source, held to clear high-key brightness and chroma, unified by neighbouring colours with a few near-complementary accents. Small black labels scatter along a modular grid at the sides and through the middle, some vertical; each starts with a solid black square and pairs an archive number with a one-line description titled from a specific object, action or place in the photo.",
+    "traits": [
+      "Square pixel colour field",
+      "Vertical pixel stretching",
+      "Clear high-key colour",
+      "Modular grid layout",
+      "Black wayfinding labels"
+    ],
+    "good": [
+      "Landscapes with clear colour layers, such as a lake shore, forest or lane",
+      "A distinct everyday object, such as a drink glass or fruit bowl",
+      "A colourful bouquet or person with a clear place in the frame"
+    ],
+    "poor": [
+      "Photos where subject and background merge into indistinct colour masses",
+      "Requests to preserve fine texture or every photographic detail below",
+      "Requests for a dark muted palette or a label-free design"
+    ]
+  },
+  "ja": {
+    "name": "ピクセル道案内",
+    "tagline": "上半分に写真を残し、下半分を明るいピクセルの色面と黒い案内ラベルにします。",
+    "look": "上半分には写真本来の写真的な見え方が残ります。下半分では、空間の層と主な色のまとまりを四角い色ブロックに置き換え、明暗に変化をつけながら縦に伸ばし、低解像度の写真を大きく拡大したように見せます。色相は写真に合わせ、明るく澄んだ色を軸に、近い色でまとめて少量の補色に近い色を添えます。黒い小さなラベルはモジュール状の格子に沿って左右と中央に散り、一部は縦組みです。各ラベルは黒い正方形から始まり、写真にある具体的な物、動作、場所を題材にした短い説明と資料番号を添えます。",
+    "traits": [
+      "四角いピクセル色面",
+      "縦方向のピクセル伸長",
+      "明るく澄んだ配色",
+      "モジュール格子",
+      "黒い案内ラベル"
+    ],
+    "good": [
+      "湖岸や森、街路など色の層がはっきりした風景",
+      "グラスや果物鉢など形のわかりやすい日用品",
+      "色彩豊かな花束や、背景がわかる人物写真"
+    ],
+    "poor": [
+      "主役と背景が混ざり、色のまとまりを見分けにくい写真",
+      "細かな質感や写真の情報を下半分にも残したい場合",
+      "暗く落ち着いた配色やラベルのない画面を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "픽셀 안내표식",
+    "tagline": "위쪽에는 사진을 그대로 두고 아래쪽은 밝은 픽셀 색면과 검은 안내 라벨로 바꿉니다.",
+    "look": "위쪽 절반은 사진의 실제 촬영 느낌을 유지합니다. 아래쪽은 공간의 층과 주요 색 덩어리를 네모난 색 블록으로 풀어내고, 명도를 엇갈리게 하며 세로로 늘여 크게 확대한 저해상도 사진처럼 보입니다. 색상은 사진에 맞추되 맑고 밝은 톤을 유지하고, 이웃한 색끼리 묶으면서 보색에 가까운 색을 조금 더합니다. 작은 검은 라벨은 모듈 격자의 양옆과 가운데에 흩어지고 일부는 세로로 놓입니다. 각 라벨은 검은 정사각형으로 시작하며 사진 속 구체적인 사물이나 동작, 장소에서 가져온 한 줄 설명과 자료 번호를 담습니다.",
+    "traits": [
+      "네모 픽셀 색면",
+      "세로 픽셀 늘임",
+      "맑고 밝은 색감",
+      "모듈 격자 배치",
+      "검은 안내 라벨"
+    ],
+    "good": [
+      "호숫가, 숲, 골목처럼 색의 층이 분명한 풍경",
+      "유리잔이나 과일 그릇처럼 형태가 뚜렷한 생활용품",
+      "색이 풍부한 꽃다발이나 배경이 드러나는 인물 사진"
+    ],
+    "poor": [
+      "주체와 배경이 섞여 주요 색 덩어리가 잘 보이지 않는 사진",
+      "아래쪽에도 세밀한 질감과 사진의 모든 정보를 남기려는 경우",
+      "어둡고 차분한 색조나 라벨 없는 화면을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "إرشاد البكسلات",
+    "tagline": "يبقي الصورة في الأعلى ويحوّل الأسفل إلى حقل بكسلات زاهٍ مع ملصقات إرشادية سوداء.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي للصورة. أما النصف السفلي فيحوّل طبقات المكان وكتله اللونية الأساسية إلى مربعات، متفاوتة السطوع وممدودة رأسياً، فتبدو كصورة منخفضة الدقة مكبّرة بشدة. تتبع الألوان الصورة مع إبقاء السطوع والتشبع واضحين، وتجمع الدرجات المتجاورة مع لمسات قليلة قريبة من الألوان المتكاملة. تتوزع ملصقات سوداء صغيرة على شبكة معيارية عند الجانبين وفي الوسط، ويأتي بعضها عمودياً؛ يبدأ كل ملصق بمربع أسود مصمت ويضم رقم أرشيف ووصفاً من سطر واحد مستمداً من شيء أو فعل أو مكان محدد في الصورة.",
+    "traits": [
+      "حقل مربعات بكسلية",
+      "تمديد البكسلات رأسياً",
+      "ألوان مشرقة وواضحة",
+      "شبكة معيارية",
+      "ملصقات إرشادية سوداء"
+    ],
+    "good": [
+      "مناظر واضحة الطبقات اللونية مثل ضفة بحيرة أو غابة أو زقاق",
+      "غرض يومي محدد الشكل مثل كأس أو وعاء فاكهة",
+      "باقة زاهية أو صورة شخص يظهر فيها المكان بوضوح"
+    ],
+    "poor": [
+      "صور يختلط فيها العنصر بالخلفية ويصعب تمييز كتل الألوان",
+      "طلب الإبقاء على الملمس الدقيق وكل تفاصيل الصورة في الأسفل",
+      "طلب لوحة قاتمة منخفضة التشبع أو تصميم بلا ملصقات"
+    ]
+  }
+}

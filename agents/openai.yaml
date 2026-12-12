@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 407"
+  short_description: "像素导视：把照片下半幅化作明亮方格像素场，并排入黑色导视标签"
+  default_prompt: "Use $xxd-panel-407 to turn my photo into Pixel Wayfinding artwork."
